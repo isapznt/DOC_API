@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Exercício 1</title>
+</head>
+<body>
+
+<h2>Lista de Itens</h2>
+
+<ul id="lista">
+</ul>
+
+<button onclick="criarLista()">Criar Lista</button>
+
+<script>
+function criarLista() {
+    const lista = document.getElementById("lista");
+
+    lista.innerHTML = "";
+
+    const fragmento = document.createDocumentFragment();
+
+    for (let i = 1; i <= 5; i++) {
+        const li = documnet.createElement("li");
+        li.textContent = "Item" + i;
+        fragmento.appendChild(li);
+    }
+    lista.appendChild(fragmento);
+    
+}
+</script>
+
+</body>
+</html>

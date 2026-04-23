@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Exercício 3</title>
+</head>
+<body>
+
+<button onclick="mostrarNomes()">Mostrar nomes</button>
+
+<ul id="lista"></ul>
+
+<script>
+function mostrarNomes() {
+    const nomes = ["João", "Maria", "Carlos", "Ana", "Pedro"];
+
+    const lista = document.getElementById("lista");
+
+    // limpa a lista antes (opcional)
+    lista.innerHTML = "";
+
+    // cria o fragmento
+    const fragmento = document.createDocumentFragment();
+
+    // percorre o array
+    nomes.forEach(nome => {
+        const li = document.createElement("li");
+        li.textContent = nome;
+        fragmento.appendChild(li);
+    });
+
+    // adiciona tudo de uma vez
+    lista.appendChild(fragmento);
+}
+</script>
+
+</body>
+</html>
